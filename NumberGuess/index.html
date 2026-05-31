@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="styles.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</head>
+<body>
+    <div class="container text-center my-5 shadow bg-light rounded" style="max-width:480px;">
+        <div class="card">
+        <h1 class="fw-bold display-5 my-3">Number Guessing Game</h1>
+        <p class="lead my-2">Guess a number between 1 and 100</p>
+        <label for="num">Enter your guess</label>
+        <input class="form-control" type="number" id="num"/>
+        <button class="btn btn-outline-primary my-3 w-100" id="butt">Guess</button>
+        <hr>
+        <h5>Result</h5>
+        <div class="alert alert-secondary" id="result">waiting for your guess...</div>
+        <p>Attempts: <span id="span">0</span></p>
+        <button class="btn btn-outline-success w-100 mb-5" id="new">New Game</button>
+        </div>
+    </div>
+    <script src="guess.js"></script>
+</body>
+</html>
